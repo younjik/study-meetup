@@ -1,4 +1,6 @@
-.env
+# 비밀 정보 (키 등)
+.env              # 빈칸 ①: 빼고 싶은 비밀 파일 이름
 
+# OS 임시 파일
 .DS_Store
 Thumbs.db
